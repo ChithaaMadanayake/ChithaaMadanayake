@@ -1,275 +1,137 @@
-<!-- ═══════════ MATRIX / CYBER-TERMINAL THEME ═══════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:110126,100:dac2ed&height=240&section=header&text=CHITHAA%20MADANAYAKE&fontSize=50&fontColor=d000ff&animation=twinkling&fontAlignY=36&desc=%5B%20FRONTEND%20%E2%80%A2%20CYBERSECURITY%20%E2%80%A2%20DESIGN%20%5D&descSize=16&descColor=c9d1d9&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:110126,100:dac2ed&height=240&section=header&text=CHITHAA%20MADANAYAKE&fontSize=50&fontColor=d000ff&animation=twinkling&fontAlignY=36&desc=Frontend%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Cybersecurity&descSize=16&descColor=c9d1d9&descAlignY=58" width="100%" alt="Chithaa Madanayake"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=b23de0&background=00000000&center=true&vCenter=true&width=760&height=50&lines=%3E+initializing+chithaa.exe+...;%3E+Hi+there!+I'm+Chithaa+%E2%9C%8B;%3E+I+build+apps+that+feel+human+and+stay+safe;%3E+Frontend+Dev+%7C+UI%2FUX+%7C+Ethical+Hacker;%3E+I+don't+believe+in+limits.+I+debug+and+dream." alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=b23de0&background=00000000&center=true&vCenter=true&width=760&height=50&lines=Hi%2C+I'm+Chithaa+%F0%9F%91%8B;I+design+and+build+websites+and+apps;I'm+learning+cybersecurity" alt="Introduction"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PLAYER-CHITHAA-ff2e97?style=for-the-badge&labelColor=0b0a1a" alt="player"/>
-<img src="https://img.shields.io/badge/CLASS-FRONTEND%20MAGE-7928ca?style=for-the-badge&labelColor=0b0a1a" alt="class"/>
-<img src="https://img.shields.io/badge/SUBCLASS-ETHICAL%20HACKER-00e5ff?style=for-the-badge&labelColor=0b0a1a" alt="subclass"/>
-<img src="https://img.shields.io/badge/REALM-SRI%20LANKA%20🇱🇰-ffb86c?style=for-the-badge&labelColor=0b0a1a" alt="realm"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ChithaaMadanayake&label=VISITORS&color=ff2e97&labelColor=0b0a1a&style=for-the-badge" alt="views"/>
+<a href="https://chithaamadanayake.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff2e97?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/chithaa-mithmaa-madanayake-a3814a293"><img src="https://img.shields.io/badge/LinkedIn-7928ca?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://tryhackme.com/p/here..cta"><img src="https://img.shields.io/badge/TryHackMe-0b0a1a?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"/></a>
+<a href="mailto:chithaa.20244018@iit.ac.lk"><img src="https://img.shields.io/badge/Email-ffb86c?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
+## About me
 
-## 🎮 &nbsp;PLAYER CARD
+- I'm a Digital Marketing Executive at Web Marketing Army, based in Sri Lanka 🇱🇰
+- I design in Figma and build with HTML, CSS, JavaScript and React
+- I'm currently learning secure coding, networking and Linux
+- In my free time I make digital art
+- I'm open to working together on new ideas
 
-<table align="center">
-<tr>
-<td width="55%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%" alt=""/>
 
-```yaml
-PLAYER ........ Chithaa Madanayake
-CLASS ......... Frontend Mage
-SUBCLASS ...... Ethical Hacker
-REALM ......... Sri Lanka
-GUILD ......... The Self-Taught
-LEVEL ......... ∞  (always grinding)
-WEAPON ........ React + Tailwind
-SHIELD ........ Cybersecurity mindset
-PET ........... A cup of coffee ☕
-SOUNDTRACK .... Late-night lo-fi 🌙
-MOTTO ......... "One pixel, one scan at a time."
-```
-
-</td>
-<td width="45%" valign="top">
-
-```text
-❤️  HP        ▰▰▰▰▰▰▰▰▰▰  Unbreakable
-☕  MANA      ▰▰▰▰▰▰▰▱▱▱  Refilling…
-⚡  XP        ▰▰▰▰▰▰▰▰▱▱  Leveling up
-🎨  CREATIVITY ▰▰▰▰▰▰▰▰▰▱
-🧠  LOGIC      ▰▰▰▰▰▰▰▰▱▱
-🕵️  STEALTH    ▰▰▰▰▰▰▱▱▱▱  (growing)
-🔥  CURIOSITY  ▰▰▰▰▰▰▰▰▰▰
-```
-
-</td>
-</tr>
-</table>
+## Tools I use
 
 <div align="center">
 
-> *“I build things that feel human, then learn how they break so I can keep them safe.”*
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tailwind,nodejs,firebase,supabase&theme=dark" alt="Languages and frameworks"/><br/>
+<img src="https://skillicons.dev/icons?i=figma,git,github,linux,postman,vscode,netlify,vercel&theme=dark" alt="Tools"/>
+
+**Security:** TryHackMe · Kali Linux · Nmap
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%" alt=""/>
 
-## 📜 &nbsp;PROFILE.JS
-
-```js
-const chithaa = {
-  alias: "Chithaa",
-  from: "Sri Lanka 🇱🇰",
-  roles: ["Frontend Developer", "UI/UX Designer", "Ethical Hacker", "Digital Artist"],
-  stack: {
-    build:  ["React", "React Native", "Tailwind", "Node.js"],
-    cloud:  ["Firebase", "Supabase", "Vercel", "Netlify"],
-    design: ["Figma", "Digital art"],
-    defend: ["TryHackMe", "Kali Linux", "Nmap"],
-  },
-  currentlyLearning: ["Secure coding", "Networking", "Linux internals"],
-  weekend: "drawing digital art & UI concepts",
-  openTo: ["collabs", "big ideas"],
-};
-
-while (alive) {
-  design();
-  code();
-  hackLegally();
-  sleep(false); // limits not found, skipping
-}
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 🎒 &nbsp;INVENTORY
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tailwind,nodejs,firebase,supabase&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=figma,git,github,linux,postman,vscode,netlify,vercel&theme=dark" />
-
-<br/><br/>
-
-![Languages](https://img.shields.io/badge/⚔️_WEAPONS-ff2e97?style=flat-square&labelColor=0b0a1a) ![Python](https://img.shields.io/badge/Python-0b0a1a?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0b0a1a?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0b0a1a?style=flat-square&logo=javascript&logoColor=F7DF1E)
-
-![Frontend](https://img.shields.io/badge/🪄_SPELLS-7928ca?style=flat-square&labelColor=0b0a1a) ![React](https://img.shields.io/badge/React-0b0a1a?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-0b0a1a?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind-0b0a1a?style=flat-square&logo=tailwindcss&logoColor=38B2AC) ![Figma](https://img.shields.io/badge/Figma-0b0a1a?style=flat-square&logo=figma&logoColor=F24E1E)
-
-![Backend](https://img.shields.io/badge/🏰_FORTRESS-00e5ff?style=flat-square&labelColor=0b0a1a) ![Node.js](https://img.shields.io/badge/Node.js-0b0a1a?style=flat-square&logo=nodedotjs&logoColor=339933) ![Firebase](https://img.shields.io/badge/Firebase-0b0a1a?style=flat-square&logo=firebase&logoColor=FFCA28) ![Supabase](https://img.shields.io/badge/Supabase-0b0a1a?style=flat-square&logo=supabase&logoColor=3ECF8E)
-
-![Tools](https://img.shields.io/badge/🧰_GADGETS-ffb86c?style=flat-square&labelColor=0b0a1a) ![Git](https://img.shields.io/badge/Git-0b0a1a?style=flat-square&logo=git&logoColor=F05032) ![Linux](https://img.shields.io/badge/Linux-0b0a1a?style=flat-square&logo=linux&logoColor=FCC624) ![Postman](https://img.shields.io/badge/Postman-0b0a1a?style=flat-square&logo=postman&logoColor=FF6C37) ![VS Code](https://img.shields.io/badge/VS_Code-0b0a1a?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![Netlify](https://img.shields.io/badge/Netlify-0b0a1a?style=flat-square&logo=netlify&logoColor=00C7B7)
-
-![Security](https://img.shields.io/badge/🛡️_STEALTH_KIT-ff003c?style=flat-square&labelColor=0b0a1a) ![TryHackMe](https://img.shields.io/badge/TryHackMe-0b0a1a?style=flat-square&logo=tryhackme&logoColor=red) ![Nmap](https://img.shields.io/badge/Nmap-0b0a1a?style=flat-square&logo=nmap&logoColor=4682B4) ![Kali](https://img.shields.io/badge/Kali_Linux-0b0a1a?style=flat-square&logo=kalilinux&logoColor=557C94)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 🌳 &nbsp;SKILL TREE
-
-```mermaid
-flowchart LR
-    A(["🌱 HTML · CSS · JS"]):::done --> B(["⚛️ React + Tailwind"]):::done
-    A --> D(["🎨 Figma UI/UX"]):::done
-    D --> B
-    B --> C(["📱 React Native"]):::done
-    A --> E(["🐍 Python · Java"]):::done
-    E --> F(["🔐 TryHackMe · Kali · Nmap"]):::active
-    C --> G(["🤖 AI-powered apps"]):::done
-    F --> H(["🛡️ Secure Coding"]):::active
-    G --> I(["🌍 Open Source"]):::locked
-    H --> J(["👑 Security-minded Engineer"]):::locked
-    I --> J
-
-    classDef done fill:#7928ca,stroke:#ff2e97,color:#ffffff,stroke-width:2px
-    classDef active fill:#ff2e97,stroke:#ffb86c,color:#ffffff,stroke-width:3px
-    classDef locked fill:#1a1a2e,stroke:#7928ca,color:#b9b9d6,stroke-width:2px,stroke-dasharray:5 5
-```
-
-<div align="center">
-
-<sub>🟣 unlocked &nbsp;·&nbsp; 🩷 in progress &nbsp;·&nbsp; ⬛ locked, coming soon</sub>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 🗺️ &nbsp;QUESTS COMPLETED
+## My projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🕵️ [Agent X](https://agent-x-zeta.vercel.app/)
-![](https://img.shields.io/badge/RANK-S-ff2e97?style=flat-square&labelColor=0b0a1a) ![](https://img.shields.io/badge/TYPE-SECURITY-ff003c?style=flat-square&labelColor=0b0a1a)
+### [Glyphfall](https://glyphfall-beta.vercel.app)
+A web game for learning new scripts by catching characters as they fall.
 
-A personal safety app that **detects hidden surveillance** using AI.
-
-![](https://img.shields.io/badge/React_Native-0b0a1a?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/AI-0b0a1a?style=flat-square&logo=openai&logoColor=00e5ff)
+`JavaScript` `HTML` `CSS`
 
 </td>
 <td width="50%" valign="top">
 
-### 💸 [WalletWatch](https://www.linkedin.com/feed/update/urn:li:activity:7214636530487709696/)
-![](https://img.shields.io/badge/RANK-A-7928ca?style=flat-square&labelColor=0b0a1a) ![](https://img.shields.io/badge/TYPE-UI%2FUX-ffb86c?style=flat-square&labelColor=0b0a1a)
+### [Agent X](https://agent-x-zeta.vercel.app/)
+A personal safety app that scans for hidden cameras and includes an AI chatbot.
 
-A modern budgeting app with a sleek, intuitive interface.
-
-![](https://img.shields.io/badge/React-0b0a1a?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/Figma-0b0a1a?style=flat-square&logo=figma&logoColor=F24E1E)
+`React Native` `Firebase` `AI`
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### [WalletWatch](https://www.linkedin.com/feed/update/urn:li:activity:7214636530487709696/)
+A budgeting app for tracking expenses and setting budgets.
+
+`React` `Figma`
+
+</td>
+<td width="50%" valign="top">
+
+### [Life Below Water](https://www.linkedin.com/feed/update/urn:li:activity:7305955316444082176/)
+A website that teaches people about ocean conservation.
+
+`HTML` `Tailwind` `JavaScript`
+
+</td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🧪 [Side Quest: CMD Script Lab](https://github.com/ChithaaMadanayake/viruses)
-![](https://img.shields.io/badge/RANK-SIDE_QUEST-ffb86c?style=flat-square&labelColor=0b0a1a)
+### [Supra Marketing](https://www.linkedin.com/feed/update/urn:li:activity:7321896235160735744/)
+A business website for a marketing company.
 
-For fun and learning: safe command-line script experiments.
+`HTML` `Tailwind` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### [CMD Script Lab](https://github.com/ChithaaMadanayake/viruses)
+Safe command-line script experiments, made to learn.
+
+`CMD`
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%" alt=""/>
 
-## 📊 &nbsp;LIVE PLAYER STATS
+## What I've learned and what's next
+
+```mermaid
+flowchart LR
+    A([HTML, CSS, JS]):::done --> B([React and Tailwind]):::done
+    A --> C([Figma UI/UX]):::done
+    B --> D([React Native]):::done
+    A --> E([Python and Java]):::done
+    E --> F([Cybersecurity]):::active
+    F --> G([Secure coding]):::active
+    D --> H([Open source]):::next
+    G --> H
+
+    classDef done fill:#7928ca,stroke:#ff2e97,color:#ffffff,stroke-width:2px
+    classDef active fill:#ff2e97,stroke:#ffb86c,color:#ffffff,stroke-width:2px
+    classDef next fill:#1a1a2e,stroke:#7928ca,color:#b9b9d6,stroke-dasharray:5 5
+```
+
+<div align="center"><sub>Purple: learned · Pink: learning now · Dashed: next</sub></div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%" alt=""/>
+
+## GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ChithaaMadanayake&show_icons=true&hide_border=false&border_color=7928ca&bg_color=0b0a1a&title_color=ff2e97&icon_color=00e5ff&text_color=e0e0ff&ring_color=ffb86c&border_radius=14&include_all_commits=true&count_private=true&custom_title=Player%20Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChithaaMadanayake&layout=donut-vertical&hide_border=false&border_color=7928ca&bg_color=0b0a1a&title_color=ff2e97&text_color=e0e0ff&border_radius=14&custom_title=Weapon%20Proficiency" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ChithaaMadanayake&show_icons=true&border_color=7928ca&bg_color=0b0a1a&title_color=ff2e97&icon_color=00e5ff&text_color=e0e0ff&border_radius=14" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChithaaMadanayake&layout=donut-vertical&border_color=7928ca&bg_color=0b0a1a&title_color=ff2e97&text_color=e0e0ff&border_radius=14" alt="Top languages"/>
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=ChithaaMadanayake&background=0b0a1a&border=7928ca&ring=ff2e97&fire=ffb86c&currStreakNum=ffffff&currStreakLabel=ff2e97&sideNums=ffffff&sideLabels=00e5ff&dates=8b8bb0&stroke=7928ca&border_radius=14" width="80%" alt="Contribution streak"/>
 
-<img src="https://streak-stats.demolab.com?user=ChithaaMadanayake&background=0b0a1a&border=7928ca&ring=ff2e97&fire=ffb86c&currStreakNum=ffffff&currStreakLabel=ff2e97&sideNums=ffffff&sideLabels=00e5ff&dates=8b8bb0&stroke=7928ca&border_radius=14" width="80%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChithaaMadanayake&bg_color=0b0a1a&color=ff2e97&line=7928ca&point=00e5ff&area=true&area_color=7928ca&hide_border=true&custom_title=XP%20Gained%20Over%20Time" width="100%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ChithaaMadanayake&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChithaaMadanayake&bg_color=0b0a1a&color=ff2e97&line=7928ca&point=00e5ff&area=true&area_color=7928ca&hide_border=true" width="100%" alt="Activity graph"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 🏆 &nbsp;ACHIEVEMENTS
-
-- [x] 🕵️ **Surveillance Slayer**: built an AI app that detects hidden surveillance (Agent X)
-- [x] 💸 **Pixel Perfectionist**: designed and shipped a budgeting app (WalletWatch)
-- [x] 🎶 **Mind Reader**: taught an app to understand emotions (MelooMood)
-- [x] 🖥️ **Client Whisperer**: delivered a business website (Supra Marketing)
-- [x] 🌙 **Night Owl**: fuelled by lo-fi and coffee
-- [ ] 🛡️ **Packet Wizard**: finish more TryHackMe learning paths
-- [ ] 🌍 **Community Hero**: contribute to open source
-- [ ] 🚀 **Legend Status**: launch the next big thing
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 📖 &nbsp;THE CODE OF HONOUR
-
-```diff
-+ Learn it. Practice it legally. Defend with it.
-+ Respect privacy. Protect people. Share what you know.
-- Never test systems you don't own or have permission to test.
-- Never use skills to harm, harass, or steal.
-```
-
-<details>
-<summary><b>🕹️ CHEAT CODE: click to unlock a secret</b></summary>
-
-<br/>
-
-```text
-↑ ↑ ↓ ↓ ← → ← → B A   ✔ CODE ACCEPTED
-
-+ Secret #1  I name variables seriously, then rename them at 2 AM.
-+ Secret #2  The best bugs are the ones that teach you something.
-+ Secret #3  Dark mode isn't a preference. It's a lifestyle.
-+ Secret #4  Lo-fi + terminal + a fresh idea = unstoppable.
-
-+30 XP  ·  Thanks for digging through my profile 💜
-```
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928ca,50:ff2e97,100:ffb86c&height=3" width="100%"/>
-
-## 📡 &nbsp;SEND A MESSAGE TO PLAYER ONE
-
-<div align="center">
-
-**💬 Ask me about:** `Web Dev` · `Cybersecurity` · `UI/UX` · `Digital Art` · `Life`
-
-<br/>
-
-<a href="https://chithaamadanayake.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ff2e97?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/chithaa-mithmaa-madanayake-a3814a293"><img src="https://img.shields.io/badge/LINKEDIN-7928ca?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://tryhackme.com/p/here..cta"><img src="https://img.shields.io/badge/TRYHACKME-0b0a1a?style=for-the-badge&logo=tryhackme&logoColor=red"/></a>
-<a href="mailto:chithaa.20244018@iit.ac.lk"><img src="https://img.shields.io/badge/EMAIL-ffb86c?style=for-the-badge&logo=gmail&logoColor=black"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=15&duration=4000&pause=1500&color=FF2E97&center=true&vCenter=true&width=700&lines=PRESS+START+TO+COLLABORATE;Let's+build+something+legendary+together+%F0%9F%9A%80;Open+to+collabs%2C+%26+crazy+ideas" alt="footer"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb86c,35:ff2e97,70:7928ca,100:0b0a1a&height=150&section=footer&text=GAME%20ON&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb86c,35:ff2e97,70:7928ca,100:0b0a1a&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting"/>
